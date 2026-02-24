@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 7dc4652270aa76946ab1da34c29e7c57
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - marioPrefab: {fileID: 1631920796602737013, guid: b37a65d0b3b10324aad26686c072b5a4, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
